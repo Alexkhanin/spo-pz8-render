@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block content %}
+<h1>Профиль</h1><article class="card"><h2>{{ user.username }}</h2><p>Группа: {{ user.student_profile.academic_group|default:"не назначена" }}</p>{% for group in user.groups.all %}<p>Роль: {{group.name}}</p>{% endfor %}{% for course in user.student_profile.courses.all %}<p>{{course.title}}</p>{% endfor %}</article>
+{% endblock %}

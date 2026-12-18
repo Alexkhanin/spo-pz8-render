@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block content %}
+<h1>Сводка по моим записям</h1><div class="grid">{% for status,total in counts %}<article class="card"><h2>{{status}}</h2><p>{{total}}</p></article>{% endfor %}</div>
+{% endblock %}

@@ -1,0 +1,12 @@
+*{box-sizing:border-box}body{margin:0;color:#25332f;background:#f5f6f1;font:16px/1.5 system-ui,sans-serif}
+.shell{max-width:1160px;margin:auto;padding:20px}header{background:#183c34}header nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+nav strong{margin-right:auto;font-size:21px}nav a,nav strong{color:white}nav a:hover{color:#d8e6ab}nav form{margin:0}
+main h1{font:600 clamp(32px,5vw,52px)/1.15 Georgia,serif;margin:20px 0}main a{color:#1d614b}
+.card,section.panel{background:white;border:1px solid #d5ddd4;border-radius:8px;padding:18px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}
+.workspace{display:grid;grid-template-columns:1.55fr 1fr;gap:20px}.actions,.filterbar{display:flex;gap:10px;flex-wrap:wrap}
+label{display:grid;gap:4px}input,select,textarea,button{padding:7px;max-width:100%;font:inherit}
+button{cursor:pointer}form p{margin:10px 0}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:9px;border-bottom:1px solid #dde4de}
+progress{width:100%;accent-color:#287950}.notice{color:#86401b}.filters label{flex:1}
+@media(max-width:900px){.workspace{grid-template-columns:1.2fr 1fr}.filterbar{display:grid;grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.workspace,.filterbar{display:block}.shell{padding:12px}nav strong{width:100%}.filterbar label{margin-bottom:10px}header nav{gap:9px}table{font-size:14px}.grid{grid-template-columns:1fr}}

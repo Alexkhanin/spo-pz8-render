@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block content %}
+{% load static %}<h1>Рабочая область заявок</h1>{% include "desk/filters.html" %}<p id="message" role="status"></p><div class="workspace"><section><p id="state" aria-live="polite">Загрузка…</p><div id="rows"></div></section><aside>{% include "desk/detail.html" %}{% include "desk/form.html" %}</aside></div><script src="{% static 'desk.js' %}" defer></script>
+{% endblock %}
